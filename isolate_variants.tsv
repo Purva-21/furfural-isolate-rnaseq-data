@@ -1,0 +1,45 @@
+site_id	position	gene_id	nucleotide_change	amino_acid_change	mutation_type	product	F1a	F1e	F2a	F2d	F3d	F3e
+V01	13895	fig|1590.2119.peg.14	A>G	Y44C	Missense	DNA recombination and repair protein RecF	1	1	1	1	1	1
+V02	33897	fig|1590.2119.peg.30	G>A	R202Q	Missense	Glucose-1-phosphate adenylyltransferase (EC 2.7.7.27)	1	0	0	1	1	0
+V03	35210	fig|1590.2119.peg.31	A>G	N261S	Missense	Glycogen biosynthesis protein GlgD, glucose-1-phosphate adenylyltransferase family	0	0	0	0	1	0
+V04	65290	fig|1590.2119.peg.59	T>C	I143V	Missense	elongation factor G-binding protein, putative	0	0	0	1	0	0
+V05	91964	fig|1590.2119.peg.83	G>A	I109I	Synonymous	Zinc-type alcohol dehydrogenase-like protein	1	0	0	0	0	0
+V06	117190	fig|1590.2119.peg.115	G>A	V64I	Missense	hypothetical protein	0	1	0	0	0	0
+V07	189669	fig|1590.2119.peg.180	A>G	I281I	Synonymous	hypothetical protein	1	0	0	0	0	0
+V08	357014	fig|1590.2119.peg.350	A>G	N86D	Missense	hypothetical protein	1	1	1	1	1	1
+V09	372803	fig|1590.2119.peg.371	A>G	L281L	Synonymous	Na+/H+ antiporter NapA	0	1	0	0	0	0
+V10	469774	fig|1590.2119.peg.463	T>C	Q318R	Missense	Carbamoyl-phosphate synthase small chain (EC 6.3.5.5)	0	1	0	0	0	0
+V11	519138	fig|1590.2119.peg.505	A>G	K112R	Missense	Transcription accessory protein (S1 RNA-binding domain)	0	1	0	0	0	0
+V12	545450	fig|1590.2119.peg.529	A>G	F45L	Missense	hypothetical protein	1	0	0	0	0	0
+V13	635411	fig|1590.2119.peg.620	T>C	Y29H	Missense	hypothetical protein	1	0	0	0	0	0
+V14	704415	fig|1590.2119.peg.688	A>G	K719E	Missense	DNA-directed RNA polymerase beta subunit (EC 2.7.7.6)	1	0	0	1	1	0
+V15	710744	fig|1590.2119.peg.690	G>A	P39L	Missense	hypothetical protein	0	0	0	1	0	0
+V16	768546	fig|1590.2119.peg.759	A>G	K359R	Missense	Citrate lyase alpha chain (EC 4.1.3.6)	1	0	0	1	1	0
+V17	790295	fig|1590.2119.peg.775	A>G	Q423R	Missense	Efflux ABC transporter for glutathione/L-cysteine, essential for assembly of bd-type respiratory oxidases	0	0	0	0	1	0
+V18	790970	fig|1590.2119.peg.776	A>G	N39S	Missense	hypothetical protein	0	1	0	0	0	0
+V19	1037042	fig|1590.2119.peg.1002	C>T	D156N	Missense	6-phosphogluconate dehydrogenase, decarboxylating (EC 1.1.1.44)	1	1	1	1	1	1
+V20	1046706	fig|1590.2119.peg.1009	T>C	L103S	Missense	hypothetical protein	0	1	0	0	0	0
+V21	1050684	fig|1590.2119.peg.1012	A>G	I209V	Missense	Oligopeptide ABC transporter, permease protein OppC (TC 3.A.1.5.1)	1	0	0	0	0	0
+V22	1179741	fig|1590.2119.peg.1124	A>G	S131G	Missense	hypothetical protein	1	0	0	0	0	0
+V23	1235773	fig|1590.2119.peg.1176	A>G	K14R	Missense	Transcriptional regulator, Xre family	0	1	0	0	0	0
+V24	1288832	fig|1590.2119.peg.1226	A>G	V20V	Synonymous	hypothetical protein	1	0	0	0	0	0
+V25	1476883	fig|1590.2119.peg.1423	T>C	Q99R	Missense	hypothetical protein	0	1	0	0	0	0
+V26	1522911	fig|1590.2119.peg.1474	A>G	Y122Y	Synonymous	DNA topoisomerase IV subunit A (EC 5.99.1.3)	0	0	0	1	0	0
+V27	1546597	fig|1590.2119.peg.1494	T>C	Q32Q	Synonymous	UPF0346 protein YozE	1	1	1	1	1	1
+V28	1638726	fig|1590.2119.peg.1586	T>C	K383E	Missense	Glycyl-tRNA synthetase beta chain (EC 6.1.1.14)	1	0	0	0	0	0
+V29	1748167	fig|1590.2119.peg.1695	T>C	P95P	Synonymous	hypothetical protein	1	0	0	0	0	0
+V30	1783097	fig|1590.2119.peg.1729	G>A	P490L	Missense	Integral membrane protein	0	0	0	0	1	0
+V31	1796401	fig|1590.2119.peg.1740	A>G	W308R	Missense	Pyruvate dehydrogenase E1 component beta subunit (EC 1.2.4.1)	0	1	0	0	0	0
+V32	1798196	fig|1590.2119.peg.1741	C>T	G81S	Missense	Pyruvate dehydrogenase E1 component alpha subunit (EC 1.2.4.1)	1	0	0	0	0	0
+V33	1870483	fig|1590.2119.peg.1811	A>G	L1L	Synonymous	5'-nucleotidase family protein in cluster with NagD-like phosphatase	1	0	0	0	0	0
+V34	1910327	fig|1590.2119.peg.1858	T>C	Q924Q	Synonymous	hypothetical protein	0	1	0	0	0	0
+V35	1929075	fig|1590.2119.peg.1869	C>T	A60A	Synonymous	FIG001621: Zinc protease	1	0	0	1	1	0
+V36	1945368	fig|1590.2119.peg.1886	A>G	N214N	Synonymous	Glutathione biosynthesis bifunctional protein gshF (EC 6.3.2.2)(EC 6.3.2.3)	1	1	1	1	1	1
+V37	2022670	fig|1590.2119.peg.1959	C>T	E522K	Missense	Phage tail length tape-measure protein T	1	0	0	0	0	0
+V38	2100511	fig|1590.2119.peg.2059	C>T	E253K	Missense	Bis-ABC ATPase SPy1206	0	1	0	0	0	0
+V39	2189886	fig|1590.2119.peg.2145	A>G	L271L	Synonymous	Cystathionine gamma-synthase (EC 2.5.1.48)	1	0	0	0	0	0
+V40	2206233	fig|1590.2119.peg.2161	A>G	V101A	Missense	hypothetical protein	1	1	1	1	1	1
+V41	2609779	fig|1590.2119.peg.2555	A>G	M94T	Missense	hypothetical protein	0	1	0	0	0	0
+V42	2795773	fig|1590.2119.peg.2751	A>G	P121P	Synonymous	Choloylglycine hydrolase (EC 3.5.1.24)	0	1	0	0	0	0
+V43	2873093	fig|1590.2119.peg.2828	T>C	S513G	Missense	alpha-L-rhamnosidase (EC 3.2.1.40)	1	0	0	0	0	0
+V44	2903221	fig|1590.2119.peg.2858	T>C	A174A	Synonymous	Transcriptional regulator, LacI family	0	1	0	0	0	0
